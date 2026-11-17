@@ -27,7 +27,7 @@ I will first summarize patient characteristics, mortality rate, and missing data
 
 For each window, I will only use measurements collected up to the prediction time to create features. I will use the same feature definitions for all four windows. These features may include basic patient characteristics available at that time and the mean, minimum, maximum, last observed value, and number of measurements for clinical variables.
 
-I will compare **Elastic Net logistic regression** and **gradient-boosted trees**. I will fill missing values in continuous predictors with the median and add indicators to show whether values are missing. I will also standardize predictors for logistic regression. All preprocessing steps that learn from data will use only the training folds.
+I will compare **Elastic Net logistic regression** and **gradient-boosted trees**. I will fill missing values in continuous predictors with the mean and add indicators to show whether values are missing. I will also standardize predictors for logistic regression. All preprocessing steps that learn from data will use only the training folds.
 
 I will use stratified nested cross-validation on set-a, with five outer folds to evaluate performance and three inner folds to select hyperparameters. I will use the same fold assignments for all time windows and model types. I will tune each time window separately but follow the same search procedure. This will help me compare the models fairly and avoid data leakage.
 
