@@ -44,10 +44,8 @@ I chose the 24h GBT as the preferred model for this project. It balances early p
 | `Final_project.ipynb` | Full code, figures, results, discussion, and AI use statement |
 | `Final_project.html` | Exported notebook |
 | `pixi.toml`, `pixi.lock` | Reproducible environment and task setup |
-| `requirements.txt` | Python dependencies and versions |
 | `data/` | Raw data |
 | `output/` | Analysis outputs |
-| `run.log` | Saved run log |
 
 
 ## 6. how to run
